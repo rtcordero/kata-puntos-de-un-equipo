@@ -5,3 +5,7 @@ import { puntosDelPartido } from './puntos.js';
 test('una victoria vale 3 puntos', () => {
   assert.equal(puntosDelPartido('3:1'), 3);
 });
+
+test('un empate vale 1 punto', () => {
+  assert.equal(puntosDelPartido('2:2'), 1);
+});
