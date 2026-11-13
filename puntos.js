@@ -8,3 +8,5 @@ export function puntosDelPartido(resultado) {
   if (nuestros === suyos) return PUNTOS_POR_EMPATE;
   return PUNTOS_POR_DERROTA;
 }
+
+export function puntosDelCampeonato(resultados) {}
