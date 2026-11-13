@@ -1,0 +1,16 @@
+{
+  "name": "kata-puntos-de-un-equipo",
+  "version": "1.0.0",
+  "description": "La kata de los puntos de un equipo resuelta con TDD en JavaScript: un commit por cada rojo, verde y refactor.",
+  "private": true,
+  "license": "MIT",
+  "author": "Rubén Tejera Cordero",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:historial": "scripts/comprobar-historial.sh"
+  }
+}
