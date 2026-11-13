@@ -1,6 +1,10 @@
+const PUNTOS_POR_VICTORIA = 3;
+const PUNTOS_POR_EMPATE = 1;
+const PUNTOS_POR_DERROTA = 0;
+
 export function puntosDelPartido(resultado) {
   const [nuestros, suyos] = resultado.split(':').map(Number);
-  if (nuestros === suyos) return 1;
-  if (nuestros < suyos) return 0;
-  return 3;
+  if (nuestros > suyos) return PUNTOS_POR_VICTORIA;
+  if (nuestros === suyos) return PUNTOS_POR_EMPATE;
+  return PUNTOS_POR_DERROTA;
 }
