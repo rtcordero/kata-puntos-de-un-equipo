@@ -17,3 +17,8 @@ test('una derrota vale 0 puntos', () => {
 test('el campeonato suma los puntos de cada partido', () => {
   assert.equal(puntosDelCampeonato(['3:1', '2:2', '0:1']), 4);
 });
+
+test('un campeonato de diez partidos, como el del enunciado', () => {
+  const resultados = ['1:0', '2:0', '0:0', '1:3', '4:2', '2:2', '0:1', '3:0', '1:1', '4:4'];
+  assert.equal(puntosDelCampeonato(resultados), 16);
+});
