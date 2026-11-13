@@ -9,3 +9,7 @@ test('una victoria vale 3 puntos', () => {
 test('un empate vale 1 punto', () => {
   assert.equal(puntosDelPartido('2:2'), 1);
 });
+
+test('una derrota vale 0 puntos', () => {
+  assert.equal(puntosDelPartido('0:1'), 0);
+});
