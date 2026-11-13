@@ -9,4 +9,6 @@ export function puntosDelPartido(resultado) {
   return PUNTOS_POR_DERROTA;
 }
 
-export function puntosDelCampeonato(resultados) {}
+export function puntosDelCampeonato(resultados) {
+  return resultados.reduce((total, resultado) => total + puntosDelPartido(resultado), 0);
+}
