@@ -51,7 +51,7 @@ Necesitas Node.js 24 o posterior (la versión fijada está en `.node-version`). 
 
 Desarrollado con el enfoque [IA Limpia](https://rubentejera.com/que-es-la-ia-limpia/): un agente de IA escribe el código siguiendo los pasos del artículo, los tests validan cada paso y el resultado se revisa y se aprueba a mano antes de publicarlo.
 
-El historial reconstruye los pasos del artículo en su mismo orden, para poder recorrerlos uno a uno. La CI comprueba en cada push que cada rojo falla y cada verde y cada refactor pasan (`npm run test:historial`).
+El historial reconstruye los pasos del artículo en su mismo orden, para poder recorrerlos uno a uno. Los casos de test, incluido el de `"10:9"`, los fija el artículo y se revisaron a mano; el agente reconstruyó el historial a partir de ellos. La CI comprueba en cada push que cada rojo falla y cada verde y cada refactor pasan (`npm run test:historial`).
 
 ## Licencia
 
